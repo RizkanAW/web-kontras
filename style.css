@@ -1,0 +1,521 @@
+:root {
+    --bg-body: #0d0e12;
+    --bg-card: #16181f;
+    --bg-header: #12141c;
+    --text-main: #f0f2f5;
+    --text-sub: #a0a5b5;
+    --accent-color: #ff3e3e;
+    --border-color: #262936;
+    --input-bg: #1c1f2b;
+}
+
+body.light-theme {
+    --bg-body: #f4f6fb;
+    --bg-card: #ffffff;
+    --bg-header: #1e293b;
+    --text-main: #1e293b;
+    --text-sub: #64748b;
+    --accent-color: #ff3e3e;
+    --border-color: #e2e8f0;
+    --input-bg: #f8fafc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: background 0.3s, color 0.3s;
+}
+
+#rizkan_main_content {
+    flex: 1;
+}
+
+#rizkan_header {
+    position: sticky;
+    top: 0;
+    background-color: var(--bg-header);
+    border-bottom: 1px solid var(--border-color);
+    z-index: 1000;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+
+.rizkan_logo h2 {
+    color: #ffffff;
+    letter-spacing: 1.5px;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.rizkan_logo span {
+    color: var(--accent-color);
+}
+
+.rizkan_nav_menu {
+    display: flex;
+    list-style: none;
+    gap: 8px;
+}
+
+.rizkan_nav_link {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.rizkan_nav_link:hover {
+    color: #ffffff;
+    background-color: rgba(255, 62, 62, 0.15);
+}
+
+.rizkan_nav_link.rizkan_nav_active {
+    color: #ffffff !important;
+    background-color: var(--accent-color) !important;
+    box-shadow: 0 4px 12px rgba(255, 62, 62, 0.4);
+}
+
+.rizkan_theme_btn {
+    background-color: var(--input-bg);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 7px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.rizkan_page_tab {
+    display: none;
+    padding: 30px 8% 60px 8%;
+}
+
+.rizkan_page_tab.rizkan_page_active {
+    display: block;
+    animation: rizkanFadeIn 0.25s ease-out forwards;
+}
+
+@keyframes rizkanFadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#rizkan_home {
+    min-height: 80vh;
+    background: linear-gradient(rgba(13, 14, 18, 0.8), rgba(13, 14, 18, 0.9)), 
+                url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.rizkan_welcome_badge {
+    display: inline-block;
+    background: rgba(255, 62, 62, 0.15);
+    color: #ff3e3e;
+    border: 1px solid rgba(255, 62, 62, 0.4);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 15px rgba(255, 62, 62, 0.2);
+    text-transform: uppercase;
+}
+
+.rizkan_hero_title {
+    font-size: 40px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.rizkan_hero_subtitle {
+    font-size: 16px;
+    color: #94a3b8;
+    max-width: 580px;
+}
+
+.rizkan_section_title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    position: relative;
+}
+
+.rizkan_section_title::after {
+    content: '';
+    display: block;
+    width: 45px;
+    height: 4px;
+    background-color: var(--accent-color);
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}
+
+.rizkan_about_box, .rizkan_contact_box, .rizkan_calc_box {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--bg-card);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.rizkan_contact_layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.rizkan_contact_info_card, .rizkan_contact_form_card {
+    background-color: var(--bg-card);
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.rizkan_info_item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: flex-start;
+}
+
+.rizkan_info_icon {
+    font-size: 22px;
+    background: rgba(255, 62, 62, 0.1);
+    border: 1px solid rgba(255, 62, 62, 0.3);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rizkan_contact_link_btn {
+    display: inline-block;
+    margin-top: 6px;
+    color: #25d366;
+    font-weight: 700;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.rizkan_contact_link_btn:hover {
+    text-decoration: underline;
+}
+
+.rizkan_filter_buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.rizkan_filter_btn {
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 8px 20px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 13px;
+    transition: 0.25s;
+}
+
+.rizkan_filter_btn.rizkan_active, .rizkan_filter_btn:hover {
+    background-color: var(--accent-color);
+    color: #fff;
+    border-color: var(--accent-color);
+}
+
+.rizkan_grid_catalog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.rizkan_card_item {
+    background-color: var(--bg-card);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.rizkan_card_item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.rizkan_card_img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    background-color: #1e293b;
+}
+
+.rizkan_card_info {
+    padding: 16px;
+}
+
+.rizkan_material_badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--accent-color);
+    background: rgba(255, 62, 62, 0.1);
+    border: 1px solid rgba(255, 62, 62, 0.25);
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
+
+.rizkan_card_title {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.rizkan_card_price {
+    color: var(--accent-color);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.rizkan_btn_wa {
+    display: block;
+    text-align: center;
+    background-color: #25d366;
+    color: #fff;
+    padding: 9px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    margin-top: 12px;
+    transition: 0.2s;
+}
+
+.rizkan_btn_wa:hover {
+    background-color: #1eb954;
+}
+
+.rizkan_star_rating {
+    display: flex;
+    gap: 6px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #444;
+    user-select: none;
+    margin: 5px 0 10px 0;
+}
+
+.rizkan_star_rating span {
+    transition: color 0.2s, transform 0.2s;
+}
+
+.rizkan_star_rating span:hover,
+.rizkan_star_rating span.active {
+    color: #ffc107;
+    transform: scale(1.15);
+}
+
+.rizkan_calc_grid {
+    display: flex;
+    gap: 15px;
+}
+
+.rizkan_calc_grid .rizkan_form_group {
+    flex: 1;
+}
+
+.rizkan_calc_result_box {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    display: none;
+}
+
+.rizkan_form_group {
+    margin-bottom: 12px;
+}
+
+.rizkan_form_group label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.rizkan_input_field, .rizkan_textarea_field {
+    width: 100%;
+    padding: 9px;
+    background-color: var(--input-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    border-radius: 6px;
+    outline: none;
+}
+
+.rizkan_input_field:focus, .rizkan_textarea_field:focus {
+    border-color: var(--accent-color);
+}
+
+.rizkan_btn_submit {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--accent-color);
+    border: none;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.rizkan_btn_submit:hover {
+    background-color: #d32f2f;
+}
+
+.rizkan_featured_wrapper, .rizkan_review_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.rizkan_featured_card, .rizkan_review_card {
+    background-color: var(--bg-card);
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+}
+
+.rizkan_featured_card {
+    border-left: 4px solid var(--accent-color);
+}
+
+.rizkan_badge {
+    background-color: var(--accent-color);
+    color: #fff;
+    font-size: 10px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.rizkan_review_user {
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--accent-color);
+    font-size: 13px;
+}
+
+.rizkan_floating_wa {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25d366;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    z-index: 1500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.2s;
+}
+
+.rizkan_floating_wa:hover {
+    transform: scale(1.05);
+}
+
+.rizkan_wa_badge {
+    position: absolute;
+    top: -7px;
+    left: 12px;
+    background: var(--accent-color);
+    color: #fff;
+    font-size: 9px;
+    padding: 2px 7px;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+
+#rizkan_footer {
+    background-color: #08090c;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    color: #64748b;
+    margin-top: auto;
+    border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+    #rizkan_header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 4%;
+    }
+
+    .rizkan_nav_menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .rizkan_hero_title {
+        font-size: 28px;
+    }
+
+    .rizkan_page_tab {
+        padding: 30px 4%;
+    }
+
+    .rizkan_contact_layout {
+        grid-template-columns: 1fr;
+    }
+
+    .rizkan_calc_grid {
+        flex-direction: column;
+    }
+}

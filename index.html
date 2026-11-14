@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontras Universe - Catalog Store</title>
+    <!-- Cache Buster v6.0 -->
+    <link rel="stylesheet" href="style.css?v=6.0">
+</head>
+<body class="dark-theme">
+
+    <header id="rizkan_header">
+        <div class="rizkan_logo">
+            <h2>Kontras <span>Universe</span></h2>
+        </div>
+        
+        <ul class="rizkan_nav_menu">
+            <li><a onclick="rizkanSwitchTab('rizkan_home', this)" class="rizkan_nav_link rizkan_nav_active">Home</a></li>
+            <li><a onclick="rizkanSwitchTab('rizkan_about', this)" class="rizkan_nav_link">Tentang & Bahan</a></li>
+            <li><a onclick="rizkanSwitchTab('rizkan_catalog', this)" class="rizkan_nav_link">Katalog</a></li>
+            <li><a onclick="rizkanSwitchTab('rizkan_featured', this)" class="rizkan_nav_link">Unggulan</a></li>
+            <li><a onclick="rizkanSwitchTab('rizkan_sizechart', this)" class="rizkan_nav_link">Tabel Ukuran</a></li>
+            <li><a onclick="rizkanSwitchTab('rizkan_reviews', this)" class="rizkan_nav_link">Ulasan</a></li>
+            <li><a onclick="rizkanSwitchTab('rizkan_contact', this)" class="rizkan_nav_link">Kontak</a></li>
+        </ul>
+
+        <button id="rizkan_theme_toggle" onclick="rizkanToggleTheme()" class="rizkan_theme_btn">☀️ Light Mode</button>
+    </header>
+
+    <main id="rizkan_main_content">
+
+        <!-- TAB 1: HOME -->
+        <section id="rizkan_home" class="rizkan_page_tab rizkan_page_active">
+            <div class="rizkan_hero_content">
+                <div class="rizkan_welcome_badge">✨ WELCOME TO OFFICIAL STORE</div>
+                <h1 class="rizkan_hero_title">Kontras Universe Apparel & Merch</h1>
+                <p class="rizkan_hero_subtitle">Kemeja custom angkatan, kaos custom spectra, sport jacket, atribut bordir, dan merchandise berkualitas.</p>
+            </div>
+        </section>
+
+        <!-- TAB 2: TENTANG & BAHAN (KEUNGGULAN RINCI & JELAS) -->
+        <section id="rizkan_about" class="rizkan_page_tab">
+            <h2 class="rizkan_section_title">Tentang Kami & Keunggulan Produk</h2>
+            
+            <div style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+                <div style="background: var(--bg-card); padding: 22px; border-radius: 12px; border: 1px solid var(--border-color);">
+                    <h3 style="color: var(--accent-color); margin-bottom: 8px;">🏬 Mengapa Memilih Kontras Universe?</h3>
+                    <p style="font-size: 14px; line-height: 1.6; color: var(--text-sub);">
+                        Kami adalah pusat konveksi & merchandise custom terpercaya khusus angkatan, organisasi, instansi, dan komunitas. Setiap produk dikerjakan dengan standar kontrol kualitas tinggi, jahitan rapi ganda (strong stitching), serta teknologi sablon & bordir komputer mutakhir yang tahan lama dan tidak mudah luntur.
+                    </p>
+                </div>
+
+                <div style="background: var(--bg-card); padding: 22px; border-radius: 12px; border: 1px solid var(--border-color);">
+                    <h3 style="color: var(--accent-color); margin-bottom: 12px;">🌟 Keunggulan Material & Produksi</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 15px; font-size: 13px;">
+                        <div style="background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; border-left: 3px solid var(--accent-color);">
+                            <b>1. Kemeja Workshirt / PDL/PDH</b>
+                            <p style="color: var(--text-sub); margin-top: 4px;">Menggunakan bahan pilihan (American Drill, Nagata, dll) yang kokoh, menyerap keringat dengan baik, tidak berbulu, dan sangat nyaman dipakai beraktivitas seharian.</p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; border-left: 3px solid var(--accent-color);">
+                            <b>2. Kaos Custom Spectra</b>
+                            <p style="color: var(--text-sub); margin-top: 4px;">Cotton Combed 24s/30s premium reaktif. Sangat adem, lembut di kulit, tidak panas, serta hasil sablon DTF/Plastisol full color yang tajam dan awet.</p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; border-left: 3px solid var(--accent-color);">
+                            <b>3. Sport Jacket / Tracktop</b>
+                            <p style="color: var(--text-sub); margin-top: 4px;">Bahan Diadora / Lotto / Taslan premium. Nyaman untuk olahraga maupun casual, tahan angin (windbreaker ringan), resleting kuat, dan jahitan presisi.</p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px; border-left: 3px solid var(--accent-color);">
+                            <b>4. Merchandise & Atribut</b>
+                            <p style="color: var(--text-sub); margin-top: 4px;">Tumbler SUS304 tahan 12 jam, bendera printing kain tetoron/satin tajam, emblem bordir komputer rapi, hingga stiker vinyl anti air.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 10px; font-size: 14px;">
+                    <p>Admin Resmi: <b>Rizkan Anwar Fauzi</b> | WhatsApp: <b>082118307687</b></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 3: KATALOG PRODUK LENGKAP -->
+        <section id="rizkan_catalog" class="rizkan_page_tab">
+            <h2 class="rizkan_section_title">Katalog Produk Custom</h2>
+
+            <div class="rizkan_filter_buttons">
+                <button class="rizkan_filter_btn rizkan_active" onclick="rizkanFilterCategory('all', this)">Semua</button>
+                <button class="rizkan_filter_btn" onclick="rizkanFilterCategory('pakaian', this)">Workshirt & Kaos</button>
+                <button class="rizkan_filter_btn" onclick="rizkanFilterCategory('jaket', this)">Sport Jacket</button>
+                <button class="rizkan_filter_btn" onclick="rizkanFilterCategory('merch', this)">Merchandise</button>
+                <button class="rizkan_filter_btn" onclick="rizkanFilterCategory('bendera', this)">Bendera</button>
+                <button class="rizkan_filter_btn" onclick="rizkanFilterCategory('stiker', this)">Stiker</button>
+                <button class="rizkan_filter_btn" onclick="rizkanFilterCategory('emblem', this)">Emblem</button>
+            </div>
+
+            <div class="rizkan_grid_catalog">
+                
+                <!-- 1. KEMEJA TANGAN PENDEK -->
+                <div class="rizkan_card_item pakaian">
+                    <img src="pdl_hitam.jpeg" onerror="this.onerror=null; this.src='pdl_hitam.jpg';" class="rizkan_card_img" alt="Workshirt Tangan Pendek">
+                    <div class="rizkan_card_info">
+                        <span class="rizkan_material_badge">Workshirt Pendek</span>
+                        <h3 class="rizkan_card_title">Kemeja Workshirt Pendek</h3>
+                        
+                        <div class="rizkan_form_group" style="margin-bottom: 8px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Size:</label>
+                            <select id="size_work_pendek" class="rizkan_input_field" style="padding: 5px; font-size: 12px;">
+                                <option value="S">Size S</option>
+                                <option value="M">Size M</option>
+                                <option value="L" selected>Size L</option>
+                                <option value="XL">Size XL</option>
+                                <option value="XXL">Size XXL (+Rp 10k)</option>
+                            </select>
+                        </div>
+
+                        <div class="rizkan_form_group" style="margin-bottom: 8px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Bahan:</label>
+                            <select id="select_bahan_pendek" onchange="updateKemejaPendek()" class="rizkan_input_field" style="padding: 5px; font-size: 12px;">
+                                <option value="american">American Drill (Rp 135.000)</option>
+                                <option value="ripstop">Ripstop (Rp 140.000)</option>
+                                <option value="taipan">Taipan Tropical (Rp 145.000)</option>
+                                <option value="kanvas">Kanvas (Rp 150.000)</option>
+                                <option value="nagata">Nagata Drill (Rp 170.000)</option>
+                            </select>
+                        </div>
+
+                        <p id="price_k_pendek" class="rizkan_card_price" style="font-size: 16px;">Rp 135.000</p>
+                        <a onclick="orderKemejaWA('pendek')" class="rizkan_btn_wa" style="cursor:pointer; margin-top: 8px;">Pesan via WA</a>
+                    </div>
+                </div>
+
+                <!-- 2. KEMEJA TANGAN PANJANG -->
+                <div class="rizkan_card_item pakaian">
+                    <img src="pdl_maroon_depan.jpeg" onerror="this.onerror=null; this.src='pdl_maroon_depan.jpg';" class="rizkan_card_img" alt="Workshirt Tangan Panjang">
+                    <div class="rizkan_card_info">
+                        <span class="rizkan_material_badge">Workshirt Panjang</span>
+                        <h3 class="rizkan_card_title">Kemeja Workshirt Panjang</h3>
+                        
+                        <div class="rizkan_form_group" style="margin-bottom: 8px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Size:</label>
+                            <select id="size_work_panjang" class="rizkan_input_field" style="padding: 5px; font-size: 12px;">
+                                <option value="S">Size S</option>
+                                <option value="M">Size M</option>
+                                <option value="L" selected>Size L</option>
+                                <option value="XL">Size XL</option>
+                                <option value="XXL">Size XXL (+Rp 10k)</option>
+                            </select>
+                        </div>
+
+                        <div class="rizkan_form_group" style="margin-bottom: 8px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Bahan:</label>
+                            <select id="select_bahan_panjang" onchange="updateKemejaPanjang()" class="rizkan_input_field" style="padding: 5px; font-size: 12px;">
+                                <option value="american">American Drill (Rp 150.000)</option>
+                                <option value="ripstop">Ripstop (Rp 155.000)</option>
+                                <option value="taipan">Taipan Tropical (Rp 160.000)</option>
+                                <option value="kanvas">Kanvas (Rp 165.000)</option>
+                                <option value="nagata">Nagata Drill (Rp 185.000)</option>
+                            </select>
+                        </div>
+
+                        <p id="price_k_panjang" class="rizkan_card_price" style="font-size: 16px;">Rp 150.000</p>
+                        <a onclick="orderKemejaWA('panjang')" class="rizkan_btn_wa" style="cursor:pointer; margin-top: 8px;">Pesan via WA</a>
+                    </div>
+                </div>
+
+                <!-- 3. KAOS CUSTOM SPECTRA -->
+                <div class="rizkan_card_item pakaian">
+                    <img src="kaos custom.jpeg" onerror="this.onerror=null; this.src='kaos custom.jpg';" class="rizkan_card_img" alt="Kaos Custom Spectra">
+                    <div class="rizkan_card_info">
+                        <span class="rizkan_material_badge">Kaos Custom Spectra</span>
+                        <h3 class="rizkan_card_title">Kaos Custom Spectra (Combed 24s)</h3>
+                        
+                        <div class="rizkan_form_group" style="margin-bottom: 8px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Size:</label>
+                            <select id="size_kaos_spectra" class="rizkan_input_field" style="padding: 5px; font-size: 12px;">
+                                <option value="S">Size S</option>
+                                <option value="M">Size M</option>
+                                <option value="L" selected>Size L</option>
+                                <option value="XL">Size XL</option>
+                                <option value="XXL">Size XXL (+Rp 10k)</option>
+                            </select>
+                        </div>
+
+                        <div class="rizkan_form_group" style="margin-bottom: 8px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Warna Kaos:</label>
+                            <select id="color_kaos_spectra" class="rizkan_input_field" style="padding: 5px; font-size: 12px;">
+                                <option value="Cokelat Tanah (Spectra)">Cokelat Tanah (Sesuai Foto)</option>
+                                <option value="Hitam Pekat">Hitam Pekat</option>
+                                <option value="Putih Bersih">Putih Bersih</option>
+                                <option value="Navy / Biru Dongker">Navy / Biru Dongker</option>
+                                <option value="Maroon">Maroon</option>
+                                <option value="Army Green">Army Green</option>
+                                <option value="Custom Warna Lain">Custom Warna Lain (Tulis di Catatan)</option>
+                            </select>
+                        </div>
+
+                        <p class="rizkan_card_price" style="font-size: 16px;">Rp 95.000</p>
+                        <a onclick="orderKaosSpectraWA()" class="rizkan_btn_wa" style="cursor:pointer; margin-top: 8px;">Pesan via WA</a>
+                    </div>
+                </div>
+
+                <!-- 4. SPORT JACKET / PERBAS JR -->
+                <div class="rizkan_card_item jaket">
+                    <img src="jacket custom.jpeg" onerror="this.onerror=null; this.src='jacket custom.jpg';" class="rizkan_card_img" alt="Sport Jacket Custom">
+                    <div class="rizkan_card_info">
+                        <span class="rizkan_material_badge">Custom Sport Jacket</span>
+                        <h3 class="rizkan_card_title">Sport Jacket / Tracktop (Perbas Jr)</h3>
+                        
+                        <div class="rizkan_form_group" style="margin-bottom: 8px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Size:</label>
+                            <select id="size_sport_jacket" class="rizkan_input_field" style="padding: 5px; font-size: 12px;">
+                                <option value="S">Size S</option>
+                                <option value="M">Size M</option>
+                                <option value="L" selected>Size L</option>
+                                <option value="XL">Size XL</option>
+                                <option value="XXL">Size XXL (+Rp 15k)</option>
+                            </select>
+                        </div>
+
+                        <div class="rizkan_form_group" style="margin-bottom: 8px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Warna Jaket:</label>
+                            <select id="color_sport_jacket" class="rizkan_input_field" style="padding: 5px; font-size: 12px;">
+                                <option value="Hitam Motif (Sesuai Foto)">Hitam Motif (Sesuai Foto)</option>
+                                <option value="Hitam Polos">Hitam Polos</option>
+                                <option value="Putih">Putih</option>
+                                <option value="Custom Kombinasi Warna">Custom Kombinasi Warna Lain</option>
+                            </select>
+                        </div>
+
+                        <p class="rizkan_card_price" style="font-size: 16px;">Rp 195.000</p>
+                        <a onclick="orderSportJacketWA()" class="rizkan_btn_wa" style="cursor:pointer; margin-top: 8px;">Pesan via WA</a>
+                    </div>
+                </div>
+
+                <!-- 5. TUMBLER CUSTOM -->
+                <div class="rizkan_card_item merch">
+                    <img src="tumbler_kontras.jpeg" onerror="this.onerror=null; this.src='tumbler_kontras.jpg';" class="rizkan_card_img" alt="Tumbler Custom">
+                    <div class="rizkan_card_info">
+                        <span class="rizkan_material_badge">Tumbler Custom (500ml)</span>
+                        <h3 class="rizkan_card_title">Tumbler Stainless Steel</h3>
+
+                        <div class="rizkan_form_group" style="margin-bottom: 10px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Varian Warna:</label>
+                            <select id="select_tumbler" onchange="updateOtherProduct('tumbler')" class="rizkan_input_field" style="padding: 6px;">
+                                <option value="hitam">Hitam (Black Matte)</option>
+                                <option value="putih">Putih (Clean White)</option>
+                                <option value="chrome">Chrome (Metallic)</option>
+                            </select>
+                        </div>
+
+                        <p id="price_tumbler" class="rizkan_card_price" style="font-size: 18px;">Rp 85.000</p>
+                        <a onclick="orderOtherWA('tumbler')" class="rizkan_btn_wa" style="cursor:pointer; margin-top: 10px;">Pesan via WA</a>
+                    </div>
+                </div>
+
+                <!-- 6. BENDERA CUSTOM -->
+                <div class="rizkan_card_item bendera">
+                    <img src="bendera_madapala.jpeg" onerror="this.onerror=null; this.src='bendera_madapala.jpg';" class="rizkan_card_img" alt="Bendera Custom">
+                    <div class="rizkan_card_info">
+                        <span class="rizkan_material_badge">Bendera Custom</span>
+                        <h3 class="rizkan_card_title">Bendera Printing Custom</h3>
+
+                        <div class="rizkan_form_group" style="margin-bottom: 10px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Kualitas Kain:</label>
+                            <select id="select_bendera" onchange="updateOtherProduct('bendera')" class="rizkan_input_field" style="padding: 6px;">
+                                <option value="standar">Standar (Rp 65.000)</option>
+                                <option value="premium">Premium (Rp 90.000)</option>
+                                <option value="medium">Medium (Rp 120.000)</option>
+                            </select>
+                        </div>
+
+                        <p id="price_bendera" class="rizkan_card_price" style="font-size: 18px;">Rp 65.000</p>
+                        <a onclick="orderOtherWA('bendera')" class="rizkan_btn_wa" style="cursor:pointer; margin-top: 10px;">Pesan via WA</a>
+                    </div>
+                </div>
+
+                <!-- 7. STIKER CUSTOM -->
+                <div class="rizkan_card_item stiker">
+                    <img src="stiker_kontras.jpeg" onerror="this.onerror=null; this.src='stiker_kontras.jpg';" class="rizkan_card_img" alt="Stiker Custom">
+                    <div class="rizkan_card_info">
+                        <span class="rizkan_material_badge">Sticker Pack</span>
+                        <h3 class="rizkan_card_title">Sticker Pack Custom</h3>
+
+                        <div class="rizkan_form_group" style="margin-bottom: 10px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Kualitas:</label>
+                            <select id="select_stiker" onchange="updateOtherProduct('stiker')" class="rizkan_input_field" style="padding: 6px;">
+                                <option value="standar">Standar (Rp 5.000)</option>
+                                <option value="premium">Premium (Rp 7.000)</option>
+                                <option value="medium">Medium (Rp 10.000)</option>
+                            </select>
+                        </div>
+
+                        <p id="price_stiker" class="rizkan_card_price" style="font-size: 18px;">Rp 5.000</p>
+                        <a onclick="orderOtherWA('stiker')" class="rizkan_btn_wa" style="cursor:pointer; margin-top: 10px;">Pesan via WA</a>
+                    </div>
+                </div>
+
+                <!-- 8. EMBLEM BORDIR -->
+                <div class="rizkan_card_item emblem">
+                    <img src="emblem_saka.jpeg" onerror="this.onerror=null; this.src='emblem_saka.jpg';" class="rizkan_card_img" alt="Emblem Bordir">
+                    <div class="rizkan_card_info">
+                        <span class="rizkan_material_badge">Emblem Custom</span>
+                        <h3 class="rizkan_card_title">Emblem Bordir Komputer</h3>
+
+                        <div class="rizkan_form_group" style="margin-bottom: 10px;">
+                            <label style="font-size: 11px; color: var(--text-sub);">Pilih Kualitas:</label>
+                            <select id="select_emblem" onchange="updateOtherProduct('emblem')" class="rizkan_input_field" style="padding: 6px;">
+                                <option value="standar">Standar (Rp 15.000)</option>
+                                <option value="premium">Premium (Rp 20.000)</option>
+                                <option value="medium">Medium 3D (Rp 30.000)</option>
+                            </select>
+                        </div>
+
+                        <p id="price_emblem" class="rizkan_card_price" style="font-size: 18px;">Rp 15.000</p>
+                        <a onclick="orderOtherWA('emblem')" class="rizkan_btn_wa" style="cursor:pointer; margin-top: 10px;">Pesan via WA</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TAB 4: UNGGULAN -->
+        <section id="rizkan_featured" class="rizkan_page_tab">
+            <h2 class="rizkan_section_title">Produk Unggulan</h2>
+            <div class="rizkan_featured_wrapper">
+                <div class="rizkan_featured_card">
+                    <span class="rizkan_badge">Best Seller</span>
+                    <h3 style="margin-top: 10px;">Kemeja Workshirt & Kaos Spectra</h3>
+                    <p style="font-size:14px; margin: 10px 0;">Pilihan terbaik untuk atribut angkatan dan komunitas dengan bahan premium serta bordir/sablon presisi tinggi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 5: TABEL UKURAN (SIZE CHART) & KALKULATOR -->
+        <section id="rizkan_sizechart" class="rizkan_page_tab">
+            <h2 class="rizkan_section_title">Tabel Ukuran (Size Chart) & Kalkulator</h2>
+            
+            <!-- TABEL UKURAN WORKSHIRT -->
+            <div class="rizkan_calc_box" style="margin-bottom: 30px; overflow-x: auto;">
+                <h3 style="margin-bottom: 12px; color: var(--accent-color);">👕 Tabel Ukuran Workshirt (Kemeja PDL / PDH Tangan Pendek & Panjang)</h3>
+                <table style="width: 100%; border-collapse: collapse; font-size: 13px; text-align: center;">
+                    <thead>
+                        <tr style="background: rgba(255,62,62,0.15); color: var(--accent-color);">
+                            <th style="padding: 10px; border: 1px solid var(--border-color);">Ukuran</th>
+                            <th style="padding: 10px; border: 1px solid var(--border-color);">Lebar Dada (cm)</th>
+                            <th style="padding: 10px; border: 1px solid var(--border-color);">Panjang Baju (cm)</th>
+                            <th style="padding: 10px; border: 1px solid var(--border-color);">Panjang Lengan Pendek</th>
+                            <th style="padding: 10px; border: 1px solid var(--border-color);">Panjang Lengan Panjang</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 8px; border: 1px solid var(--border-color); font-weight: bold;">S</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">48</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">68</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">22</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">58</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 8px; border: 1px solid var(--border-color); font-weight: bold;">M</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">51</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">70</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">23</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">60</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 8px; border: 1px solid var(--border-color); font-weight: bold;">L</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">54</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">72</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">24</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">62</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 8px; border: 1px solid var(--border-color); font-weight: bold;">XL</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">57</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">74</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">25</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">64</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 8px; border: 1px solid var(--border-color); font-weight: bold;">XXL</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">60</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">76</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">26</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">66</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TABEL UKURAN KAOS -->
+            <div class="rizkan_calc_box" style="margin-bottom: 30px; overflow-x: auto;">
+                <h3 style="margin-bottom: 12px; color: var(--accent-color);">👕 Tabel Ukuran Kaos Custom (Spectra / Tangan Pendek & Panjang)</h3>
+                <table style="width: 100%; border-collapse: collapse; font-size: 13px; text-align: center;">
+                    <thead>
+                        <tr style="background: rgba(255,62,62,0.15); color: var(--accent-color);">
+                            <th style="padding: 10px; border: 1px solid var(--border-color);">Ukuran</th>
+                            <th style="padding: 10px; border: 1px solid var(--border-color);">Lebar Dada (cm)</th>
+                            <th style="padding: 10px; border: 1px solid var(--border-color);">Panjang Kaos (cm)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 8px; border: 1px solid var(--border-color); font-weight: bold;">S</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">46</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">67</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 8px; border: 1px solid var(--border-color); font-weight: bold;">M</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">48</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">69</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 8px; border: 1px solid var(--border-color); font-weight: bold;">L</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">50</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">71</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 8px; border: 1px solid var(--border-color); font-weight: bold;">XL</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">53</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">73</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 8px; border: 1px solid var(--border-color); font-weight: bold;">XXL</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">56</td>
+                            <td style="padding: 8px; border: 1px solid var(--border-color);">75</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- KALKULATOR BENDERA -->
+            <div class="rizkan_calc_box" style="margin-bottom: 20px;">
+                <h3 style="margin-bottom: 15px; text-align: center;">🚩 Kalkulator Harga Custom Bendera</h3>
+                <div class="rizkan_form_group">
+                    <label>Pilih Jenis Kualitas Bendera:</label>
+                    <select id="flag_type" class="rizkan_input_field">
+                        <option value="65000">Standar (Rp 65.000 / 100x100cm)</option>
+                        <option value="90000">Premium (Rp 90.000 / 100x100cm)</option>
+                        <option value="120000">Medium (Rp 120.000 / 100x100cm)</option>
+                    </select>
+                </div>
+                <div class="rizkan_calc_grid">
+                    <div class="rizkan_form_group">
+                        <label for="flag_p">Panjang (cm):</label>
+                        <input type="number" id="flag_p" placeholder="Min 100" class="rizkan_input_field" value="100">
+                    </div>
+                    <div class="rizkan_form_group">
+                        <label for="flag_l">Lebar (cm):</label>
+                        <input type="number" id="flag_l" placeholder="Min 100" class="rizkan_input_field" value="100">
+                    </div>
+                </div>
+                <button onclick="rizkanCalculateFlagPrice()" class="rizkan_btn_submit" style="margin-top: 10px; background-color: #25d366;">Hitung Harga Bendera</button>
+                <div id="flag_calc_result" class="rizkan_calc_result_box"></div>
+            </div>
+
+            <!-- KALKULATOR STIKER -->
+            <div class="rizkan_calc_box">
+                <h3 style="margin-bottom: 15px; text-align: center;">🏷️ Kalkulator Harga Custom Stiker</h3>
+                <div class="rizkan_form_group">
+                    <label>Pilih Jenis Kualitas Stiker:</label>
+                    <select id="sticker_type" class="rizkan_input_field">
+                        <option value="5000">Standar (Rp 5.000 / 10x5cm)</option>
+                        <option value="7000">Premium (Rp 7.000 / 10x5cm)</option>
+                        <option value="10000">Medium (Rp 10.000 / 10x5cm)</option>
+                    </select>
+                </div>
+                <div class="rizkan_calc_grid">
+                    <div class="rizkan_form_group">
+                        <label for="sticker_p">Panjang (cm):</label>
+                        <input type="number" id="sticker_p" placeholder="Min 10" class="rizkan_input_field" value="10">
+                    </div>
+                    <div class="rizkan_form_group">
+                        <label for="sticker_l">Lebar (cm):</label>
+                        <input type="number" id="sticker_l" placeholder="Min 5" class="rizkan_input_field" value="5">
+                    </div>
+                </div>
+                <button onclick="rizkanCalculateStickerPrice()" class="rizkan_btn_submit" style="margin-top: 10px; background-color: #25d366;">Hitung Harga Stiker</button>
+                <div id="sticker_calc_result" class="rizkan_calc_result_box"></div>
+            </div>
+        </section>
+
+        <!-- TAB 6: ULASAN -->
+        <section id="rizkan_reviews" class="rizkan_page_tab">
+            <h2 class="rizkan_section_title">Ulasan Pelanggan</h2>
+
+            <div class="rizkan_contact_box" style="margin-bottom: 40px;">
+                <h3 style="text-align: center; margin-bottom: 15px; color: var(--accent-color);">✍️ Berikan Ulasan Anda</h3>
+                
+                <form id="rizkan_review_form" onsubmit="rizkanAddReview(event)">
+                    <div class="rizkan_form_group">
+                        <label for="review_name">Nama / Angkatan / Organisasi:</label>
+                        <input type="text" id="review_name" class="rizkan_input_field" placeholder="Contoh: Rizkan - TI 2025" required>
+                    </div>
+
+                    <div class="rizkan_form_group">
+                        <label>Pilih Rating Bintang:</label>
+                        <div class="rizkan_star_rating">
+                            <span onclick="rizkanSetRating(1)">★</span>
+                            <span onclick="rizkanSetRating(2)">★</span>
+                            <span onclick="rizkanSetRating(3)">★</span>
+                            <span onclick="rizkanSetRating(4)">★</span>
+                            <span onclick="rizkanSetRating(5)">★</span>
+                        </div>
+                        <input type="hidden" id="review_rating_val" value="5">
+                    </div>
+
+                    <div class="rizkan_form_group">
+                        <label for="review_text">Pesan Ulasan / Pengalaman:</label>
+                        <textarea id="review_text" class="rizkan_textarea_field" rows="3" placeholder="Tuliskan ulasan mengenai produk & pelayanan kami..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="rizkan_btn_submit">Kirim Ulasan & Chat Admin WA</button>
+                </form>
+            </div>
+
+            <div id="rizkan_review_container" class="rizkan_review_grid">
+                <div class="rizkan_review_card">
+                    <div style="color: #ffc107; font-size: 16px; margin-bottom: 8px;">★★★★★</div>
+                    <p>"Kemeja bahan Nagata Drill-nya adem banget. Kaos Spectra-nya juga mantap!"</p>
+                    <div class="rizkan_review_user">- Angkatan TI 2025</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 7: KONTAK -->
+        <section id="rizkan_contact" class="rizkan_page_tab">
+            <h2 class="rizkan_section_title">Hubungi Kami & Konsultasi</h2>
+
+            <div class="rizkan_contact_layout">
+                
+                <!-- KOLOM KIRI: INFO KONTAK -->
+                <div class="rizkan_contact_info_card">
+                    <h3 style="color: var(--accent-color); margin-bottom: 18px; font-size: 20px;">📌 Informasi Kontak Store</h3>
+                    
+                    <div class="rizkan_info_item">
+                        <div class="rizkan_info_icon">📱</div>
+                        <div>
+                            <b>WhatsApp Admin Utama</b>
+                            <p>Rizkan Anwar Fauzi (0821-1830-7687)</p>
+                            <a href="https://wa.me/6282118307687" target="_blank" class="rizkan_contact_link_btn">Chat via WA Sekarang &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="rizkan_info_item">
+                        <div class="rizkan_info_icon">📸</div>
+                        <div>
+                            <b>Instagram Resmi Store</b>
+                            <p>@kontras.unvrs</p>
+                            <a href="https://instagram.com/kontras.unvrs" target="_blank" class="rizkan_contact_link_btn" style="color: #E1306C;">Kunjungi IG @kontras.unvrs &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="rizkan_info_item">
+                        <div class="rizkan_info_icon">📍</div>
+                        <div>
+                            <b>Lokasi Production Studio</b>
+                            <p>Tasikmalaya, Jawa Barat, Indonesia</p>
+                        </div>
+                    </div>
+
+                    <div class="rizkan_info_item">
+                        <div class="rizkan_info_icon">⏰</div>
+                        <div>
+                            <b>Jam Operasional Layanan</b>
+                            <p>Senin – Sabtu: 08.00 – 21.00 WIB<br><span style="color: #888; font-size: 11px;">*Minggu & Hari Libur Tetap Melayani Chat WA</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KOLOM KANAN: FORM PESAN KE WA -->
+                <div class="rizkan_contact_form_card">
+                    <h3 style="margin-bottom: 18px; color: var(--accent-color); font-size: 20px;">💬 Form Konsultasi & Pesan Custom</h3>
+                    
+                    <form onsubmit="rizkanSendDirectMessage(event)">
+                        <div class="rizkan_form_group">
+                            <label for="contact_name">Nama Lengkap / Instansi:</label>
+                            <input type="text" id="contact_name" class="rizkan_input_field" placeholder="Masukkan nama kamu" required>
+                        </div>
+
+                        <div class="rizkan_form_group">
+                            <label for="contact_subject">Subjek / Kebutuhan Custom:</label>
+                            <select id="contact_subject" class="rizkan_input_field">
+                                <option value="Kemeja Angkatan PDL/PDH">Kemeja Angkatan Custom (PDL/PDH)</option>
+                                <option value="Kaos Custom Spectra">Kaos Custom Spectra</option>
+                                <option value="Sport Jacket / Tracktop">Sport Jacket / Tracktop</option>
+                                <option value="Bendera Printing">Bendera Custom Printing</option>
+                                <option value="Stiker Custom Pack">Stiker Custom Pack</option>
+                                <option value="Emblem Bordir Komputer">Emblem Bordir Komputer</option>
+                                <option value="Tumbler Stainless Steel">Tumbler Stainless Steel</option>
+                            </select>
+                        </div>
+
+                        <div class="rizkan_form_group">
+                            <label for="contact_msg">Detail Pesan / Pertanyaan:</label>
+                            <textarea id="contact_msg" class="rizkan_textarea_field" rows="4" placeholder="Tuliskan jumlah pemesanan, konsep desain, atau pertanyaan kamu di sini..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="rizkan_btn_submit" style="background-color: #25d366; display: flex; justify-content: center; align-items: center; gap: 8px;">
+                            <span>🚀 Kirim Pesan Langsung ke WA Admin</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FLOATING WA BUTTON -->
+    <a href="https://wa.me/6282118307687?text=Halo%20Admin%20Rizkan%20Fauzi,%20saya%20ingin%20tanya%20produk%20Kontras%20Universe" target="_blank" class="rizkan_floating_wa">
+        <span class="rizkan_wa_badge">Online Admin</span>
+        💬 Chat WA
+    </a>
+
+    <footer id="rizkan_footer">
+        <p>&copy; 2026 Kontras Universe Store. Managed by Rizkan Anwar Fauzi | IG: @kontras.unvrs</p>
+    </footer>
+
+    <!-- Cache Buster v6.0 -->
+    <script src="script.js?v=6.0"></script>
+</body>
+</html>

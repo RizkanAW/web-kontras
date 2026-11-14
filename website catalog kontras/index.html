@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontras Universe - Official Store & Custom Merch</title>
+    <!-- Hubungkan ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGASI / HEADER -->
+    <header id="rizkan_header">
+        <div class="rizkan_logo">
+            <h2>Kontras <span>Universe</span></h2>
+        </div>
+        <ul class="rizkan_nav_menu">
+            <li><a href="#rizkan_home" class="rizkan_nav_link">Home</a></li>
+            <li><a href="#rizkan_about" class="rizkan_nav_link">Tentang</a></li>
+            <li><a href="#rizkan_catalog" class="rizkan_nav_link">Katalog</a></li>
+            <li><a href="#rizkan_featured" class="rizkan_nav_link">Unggulan</a></li>
+            <li><a href="#rizkan_sizechart" class="rizkan_nav_link">Ukuran</a></li>
+            <li><a href="#rizkan_reviews" class="rizkan_nav_link">Ulasan</a></li>
+            <li><a href="#rizkan_contact" class="rizkan_nav_link">Kontak</a></li>
+        </ul>
+    </header>
+
+    <!-- SECTION 1: HOME -->
+    <section id="rizkan_home">
+        <h1 class="rizkan_hero_title">Kontras Universe Apparel & Merch</h1>
+        <p class="rizkan_hero_subtitle">Kemeja custom angkatan, atribut bordir, gantungan kunci, dan merchandise berkualitas.</p>
+        <a href="#rizkan_catalog" class="rizkan_btn_cta">Lihat Katalog Produk</a>
+    </section>
+
+    <!-- SECTION 2: TENTANG KAMI -->
+    <section id="rizkan_about" class="rizkan_section">
+        <h2 class="rizkan_section_title">Tentang Kami</h2>
+        <div class="rizkan_about_box">
+            <p><b>Kontras Universe</b> melayani pembuatan pakaian custom angkatan, kemeja PDL/PDH, bordir emblem, serta beragam merchandise custom seperti tumbler, gantungan kunci, dan stiker.</p>
+            <br>
+            <p>Admin Resmi: <b>Rizkan Anwar Fauzi</b> | WhatsApp: <b>082118307687</b></p>
+        </div>
+    </section>
+
+    <!-- SECTION 3: KATALOG PRODUK -->
+    <section id="rizkan_catalog" class="rizkan_section">
+        <h2 class="rizkan_section_title">Katalog Produk</h2>
+        
+        <!-- Filter Buttons -->
+        <div class="rizkan_filter_buttons">
+            <button class="rizkan_filter_btn rizkan_active" onclick="rizkanFilterCategory('all', this)">Semua</button>
+            <button class="rizkan_filter_btn" onclick="rizkanFilterCategory('pakaian', this)">Kemeja & Pakaian</button>
+            <button class="rizkan_filter_btn" onclick="rizkanFilterCategory('emblem', this)">Emblem / Badge</button>
+            <button class="rizkan_filter_btn" onclick="rizkanFilterCategory('merch', this)">Merchandise</button>
+        </div>
+
+        <div class="rizkan_grid_catalog">
+            <!-- Item 1: Kemeja PDL Hitam -->
+            <div class="rizkan_card_item pakaian">
+                <img src="pdl_hitam.jpeg" class="rizkan_card_img" alt="Kemeja PDL Custom Teknik Informatika">
+                <div class="rizkan_card_info">
+                    <h3 class="rizkan_card_title">Kemeja PDL Custom Black TI</h3>
+                    <p class="rizkan_card_price">Rp 145.000</p>
+                    <a href="https://wa.me/6282118307687?text=Halo%20Admin%20Rizkan,%20saya%20ingin%20pesan%20Kemeja%20PDL%20Custom%20Black%20TI" target="_blank" class="rizkan_btn_wa">Beli via WA</a>
+                </div>
+            </div>
+            <!-- Item 2: Kemeja Combination Maroon -->
+            <div class="rizkan_card_item pakaian">
+                <img src="pdl_maroon_depan.jpeg" class="rizkan_card_img" alt="Kemeja Kombinasi Maroon Cream">
+                <div class="rizkan_card_info">
+                    <h3 class="rizkan_card_title">Kemeja Angkatan Maroon Cream</h3>
+                    <p class="rizkan_card_price">Rp 155.000</p>
+                    <a href="https://wa.me/6282118307687?text=Halo%20Admin%20Rizkan,%20saya%20ingin%20pesan%20Kemeja%20Angkatan%20Maroon%20Cream" target="_blank" class="rizkan_btn_wa">Beli via WA</a>
+                </div>
+            </div>
+            <!-- Item 3: Emblem Saka Bhayangkara -->
+            <div class="rizkan_card_item emblem">
+                <img src="emblem_saka.jpeg" class="rizkan_card_img" alt="Emblem Bordir Saka Bhayangkara">
+                <div class="rizkan_card_info">
+                    <h3 class="rizkan_card_title">Emblem Bordir Saka Bhayangkara</h3>
+                    <p class="rizkan_card_price">Rp 15.000</p>
+                    <a href="https://wa.me/6282118307687?text=Halo%20Admin%20Rizkan,%20saya%20ingin%20pesan%20Emblem%20Bordir%20Saka%20Bhayangkara" target="_blank" class="rizkan_btn_wa">Beli via WA</a>
+                </div>
+            </div>
+            <!-- Item 4: Emblem KH. Wahid Hasyim -->
+            <div class="rizkan_card_item emblem">
+                <img src="emblem_wahid_hasyim.jpeg" class="rizkan_card_img" alt="Emblem Bordir KH. Wahid Hasyim">
+                <div class="rizkan_card_info">
+                    <h3 class="rizkan_card_title">Emblem Bordir KH. Wahid Hasyim</h3>
+                    <p class="rizkan_card_price">Rp 15.000</p>
+                    <a href="https://wa.me/6282118307687?text=Halo%20Admin%20Rizkan,%20saya%20ingin%20pesan%20Emblem%20Bordir%20KH.%20Wahid%20Hasyim" target="_blank" class="rizkan_btn_wa">Beli via WA</a>
+                </div>
+            </div>
+            <!-- Item 5: Bendera Madapala -->
+            <div class="rizkan_card_item merch">
+                <img src="bendera_madapala.jpeg" class="rizkan_card_img" alt="Bendera Pecinta Alam Madapala">
+                <div class="rizkan_card_info">
+                    <h3 class="rizkan_card_title">Bendera Custom Pecinta Alam</h3>
+                    <p class="rizkan_card_price">Rp 65.000</p>
+                    <a href="https://wa.me/6282118307687?text=Halo%20Admin%20Rizkan,%20saya%20ingin%20pesan%20Bendera%20Custom%20Pecinta%20Alam" target="_blank" class="rizkan_btn_wa">Beli via WA</a>
+                </div>
+            </div>
+            <!-- Item 6: Gantungan Kunci TI -->
+            <div class="rizkan_card_item merch">
+                <img src="gantungan_kunci_ti.jpeg" class="rizkan_card_img" alt="Gantungan Kunci Akrilik TI">
+                <div class="rizkan_card_info">
+                    <h3 class="rizkan_card_title">Gantungan Kunci Akrilik TI</h3>
+                    <p class="rizkan_card_price">Rp 10.000</p>
+                    <a href="https://wa.me/6282118307687?text=Halo%20Admin%20Rizkan,%20saya%20ingin%20pesan%20Gantungan%20Kunci%20Akrilik%20TI" target="_blank" class="rizkan_btn_wa">Beli via WA</a>
+                </div>
+            </div>
+            <!-- Item 7: Tumbler Kontras Universe -->
+            <div class="rizkan_card_item merch">
+                <img src="tumbler_kontras.jpeg" class="rizkan_card_img" alt="Tumbler Custom Stainless Steel">
+                <div class="rizkan_card_info">
+                    <h3 class="rizkan_card_title">Tumbler Stainless Steel Custom</h3>
+                    <p class="rizkan_card_price">Rp 85.000</p>
+                    <a href="https://wa.me/6282118307687?text=Halo%20Admin%20Rizkan,%20saya%20ingin%20pesan%20Tumbler%20Stainless%20Steel%20Custom" target="_blank" class="rizkan_btn_wa">Beli via WA</a>
+                </div>
+            </div>
+            <!-- Item 8: Sticker Pack Kontras Universe -->
+            <div class="rizkan_card_item merch">
+                <img src="stiker_kontras.jpeg" class="rizkan_card_img" alt="Sticker Pack Vinyl Kontras Universe">
+                <div class="rizkan_card_info">
+                    <h3 class="rizkan_card_title">Sticker Pack Vinyl Die-Cut</h3>
+                    <p class="rizkan_card_price">Rp 15.000</p>
+                    <a href="https://wa.me/6282118307687?text=Halo%20Admin%20Rizkan,%20saya%20ingin%20pesan%20Sticker%20Pack%20Vinyl%20Die-Cut" target="_blank" class="rizkan_btn_wa">Beli via WA</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: UNGGULAN / BEST SELLER -->
+    <section id="rizkan_featured" class="rizkan_section">
+        <h2 class="rizkan_section_title">Produk Unggulan</h2>
+        <div class="rizkan_featured_wrapper">
+            <div class="rizkan_featured_card">
+                <span class="rizkan_badge">Best Seller</span>
+                <h3 style="margin-top: 10px; color:#fff;">Kemeja Angkatan Custom</h3>
+                <p style="font-size:14px; margin: 10px 0;">Bahan Amerikan Drill tebal, bordir komputer presisi, bebas custom nama dan logo.</p>
+                <p class="rizkan_card_price">Rp 145.000 - Rp 155.000</p>
+            </div>
+            <div class="rizkan_featured_card">
+                <span class="rizkan_badge">Paling Dicari</span>
+                <h3 style="margin-top: 10px; color:#fff;">Gantungan Kunci & Stiker Pack</h3>
+                <p style="font-size:14px; margin: 10px 0;">Cocok untuk souvenir acara angkatan, organisasi, atau event jurusan.</p>
+                <p class="rizkan_card_price">Rp 10.000 - Rp 15.000</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: PANDUAN UKURAN -->
+    <section id="rizkan_sizechart" class="rizkan_section">
+        <h2 class="rizkan_section_title">Panduan Ukuran Kemeja (Size Chart)</h2>
+        <div class="rizkan_table_container">
+            <table class="rizkan_table">
+                <thead>
+                    <tr>
+                        <th>Size</th>
+                        <th>Lebar Dada (cm)</th>
+                        <th>Panjang Baju (cm)</th>
+                        <th>Panjang Lengan (cm)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>S</td>
+                        <td>48</td>
+                        <td>68</td>
+                        <td>58</td>
+                    </tr>
+                    <tr>
+                        <td>M</td>
+                        <td>51</td>
+                        <td>70</td>
+                        <td>60</td>
+                    </tr>
+                    <tr>
+                        <td>L</td>
+                        <td>54</td>
+                        <td>73</td>
+                        <td>61</td>
+                    </tr>
+                    <tr>
+                        <td>XL</td>
+                        <td>57</td>
+                        <td>75</td>
+                        <td>62</td>
+                    </tr>
+                    <tr>
+                        <td>XXL</td>
+                        <td>60</td>
+                        <td>77</td>
+                        <td>63</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- SECTION 6: ULASAN / TESTIMONI -->
+    <section id="rizkan_reviews" class="rizkan_section">
+        <h2 class="rizkan_section_title">Ulasan Pelanggan</h2>
+        <div class="rizkan_review_grid">
+            <div class="rizkan_review_card">
+                <p>"Kemeja angkatannya rapih banget, bordiran logo presisi dan pengerjaannya cepat!"</p>
+                <div class="rizkan_review_user">- Angkatan TI 2025</div>
+            </div>
+            <div class="rizkan_review_card">
+                <p>"Gantungan kunci dan tumblernya keren abis buat souvenir acara. Adminnya fast respon!"</p>
+                <div class="rizkan_review_user">- Panitia Diklat</div>
+            </div>
+            <div class="rizkan_review_card">
+                <p>"Emblem bordirannya tebal dan warna benangnya tajam. Recommended store!"</p>
+                <div class="rizkan_review_user">- Anggota Saka Bhayangkara</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: KONTAK / FORM PEMESANAN -->
+    <section id="rizkan_contact" class="rizkan_section">
+        <h2 class="rizkan_section_title">Hubungi Admin / Pesan via WA</h2>
+        <div class="rizkan_contact_box">
+            <div style="text-align: center; margin-bottom: 20px;">
+                <p style="font-size: 16px;"><b>Admin WhatsApp:</b> Rizkan Anwar Fauzi</p>
+                <p style="font-size: 18px; color: #ff3e3e; margin-top: 5px;"><b>0821-1830-7687</b></p>
+                <a href="https://wa.me/6282118307687?text=Halo%20Admin%20Rizkan,%20saya%20ingin%20bertanya%20mengenai%20produk%20Kontras%20Universe" target="_blank" class="rizkan_btn_cta" style="margin-top: 15px; background-color: #25d366; display: inline-block;">Chat WhatsApp Langsung</a>
+            </div>
+
+            <hr style="border: 0; border-top: 1px solid #444; margin: 25px 0;">
+
+            <form id="rizkan_contact_form" onsubmit="rizkanSendToWhatsApp(event)">
+                <div class="rizkan_form_group">
+                    <label for="rizkan_nama">Nama Lengkap:</label>
+                    <input type="text" id="rizkan_nama" class="rizkan_input_field" placeholder="Masukkan nama anda" required>
+                </div>
+                <div class="rizkan_form_group">
+                    <label for="rizkan_produk">Pilih / Tulis Produk:</label>
+                    <input type="text" id="rizkan_produk" class="rizkan_input_field" placeholder="Contoh: Kemeja PDL TI / Tumbler Custom" required>
+                </div>
+                <div class="rizkan_form_group">
+                    <label for="rizkan_pesan">Detail Pesanan / Catatan Ukuran:</label>
+                    <textarea id="rizkan_pesan" class="rizkan_textarea_field" rows="4" placeholder="Tuliskan jumlah, ukuran (S/M/L/XL), atau pertanyaan..." required></textarea>
+                </div>
+                <button type="submit" class="rizkan_btn_submit" style="background-color: #25d366;">Kirim Pesan ke WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="rizkan_footer">
+        <p>&copy; 2026 Kontras Universe Store. Managed by Rizkan Anwar Fauzi.</p>
+    </footer>
+
+    <!-- Hubungkan ke file JavaScript eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
